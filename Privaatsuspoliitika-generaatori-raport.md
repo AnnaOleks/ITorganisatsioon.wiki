@@ -17,6 +17,7 @@ See projekt on privaatsuspoliitika generaator, mis võimaldab kasutajatel sisest
 * Python 3.x
 * JSON-moodulit (kaasas Pythoniga)
 
+
 2. Koodi käivitamine 
 * Laadige alla või kloonige kood oma arvutisse.
 * Käivitage terminalis või käsureal:
@@ -43,10 +44,10 @@ See fail sisaldab privaatsuspoliitika HTML-vormingus, mis põhineb kasutaja andm
 
 ## Tulevased täiustused
 
-Tõlke tugi – Võimalus genereerida poliitika erinevates keeltes.
-Graafiline kasutajaliides – Lihtsam kasutajaliides mitte-tehnilistele inimestele.
-Pilvesalvestus – Võimalus salvestada andmed otse pilve.
-Andmekaitse regulatsioonide täiendused – Kohandamine vastavalt GDPR-le või teistele regulatsioonidele.
+* Tõlke tugi – Võimalus genereerida poliitika erinevates keeltes.
+* Graafiline kasutajaliides – Lihtsam kasutajaliides mitte-tehnilistele inimestele.
+* Pilvesalvestus – Võimalus salvestada andmed otse pilve.
+* Andmekaitse regulatsioonide täiendused – Kohandamine vastavalt GDPR-le või teistele regulatsioonidele.
 
 
 ## Kokkuvõte

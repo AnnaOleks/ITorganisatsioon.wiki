@@ -1,8 +1,7 @@
-## Privaatsuspoliitika generaatori raport
-
-### Eesmärk ja kirjeldus
+## Eesmärk ja kirjeldus
 
 See projekt on privaatsuspoliitika generaator, mis võimaldab kasutajatel sisestada oma ettevõtte andmed, kontrollida e-posti aadressi kehtivust ning genereerida automaatselt JSON- ja HTML-failid, mis sisaldavad sisestatud andmeid.
+
 **Peamised funktsioonid:**
 * Kasutaja sisestab ettevõtte nime ja kontaktandmed.
 * Kontrollib e-posti aadressi õigsust.

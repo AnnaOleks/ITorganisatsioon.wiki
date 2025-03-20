@@ -1,3 +1,5 @@
+[KOOD >>](https://github.com/AnnaOleks/ITorganisatsioon/blob/7e7dc37cff18cb0a14edca35df86179fa3377351/Oigused.py)
+
 ## Eesmärk ja kirjeldus
 
 See projekt on privaatsuspoliitika generaator, mis võimaldab kasutajatel sisestada oma ettevõtte andmed, kontrollida e-posti aadressi kehtivust ning genereerida automaatselt JSON- ja HTML-failid, mis sisaldavad sisestatud andmeid.
